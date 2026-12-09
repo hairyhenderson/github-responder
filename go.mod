@@ -5,7 +5,7 @@ go 1.27.0
 toolchain go1.27.4
 
 require (
-	filippo.io/mostly-harmless/cryptosource v0.0.0-20261103164203-dfa6dee15068
+	filippo.io/mostly-harmless/cryptosource v0.0.0-20261201141658-f05ece261564
 	github.com/caddyserver/certmagic v0.25.6
 	github.com/coreos/go-iptables v0.8.0
 	github.com/google/go-github/v93 v93.0.0
