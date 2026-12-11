@@ -2,7 +2,7 @@ module github.com/hairyhenderson/github-responder
 
 go 1.27.0
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	filippo.io/mostly-harmless/cryptosource v0.0.0-20261201141658-f05ece261564
