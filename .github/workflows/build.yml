@@ -17,7 +17,7 @@ jobs:
   test:
     runs-on: ubuntu-latest
     container:
-      image: ghcr.io/hairyhenderson/gomplate-ci-build:latest@sha256:72c4f3a322eb32cff698f7fbcb996abe1f542a3c3195bd2649edf9d42789655e
+      image: ghcr.io/hairyhenderson/gomplate-ci-build:latest@sha256:1892dc0a3bbe7f36231622f7e590928a497d3815c104dc6374da062b2f778bc4
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
