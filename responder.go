@@ -173,7 +173,7 @@ func slogHandler(next http.Handler) http.Handler {
 			level = slog.LevelWarn
 		}
 
-		slog.Log(r.Context(), level, fmt.Sprintf("%s %s - %d", r.Method, r.URL, lrw.statusCode),
+		slog.Log(r.Context(), level, "handled request",
 			"method", r.Method,
 			"url", r.URL.String(),
 			"remoteAddr", r.RemoteAddr,
