@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.6](https://github.com/hairyhenderson/github-responder/compare/v0.1.5...v0.1.6) (2026-12-26)
+
+
+### Bug Fixes
+
+* **gomod:** update filippo.io/mostly-harmless/cryptosource digest to f05ece2 ([#496](https://github.com/hairyhenderson/github-responder/issues/496)) ([071d8ac](https://github.com/hairyhenderson/github-responder/commit/071d8aca4646939d5d4d871e90e3eb185902304a))
+* **gomod:** update module golang.org/x/term to v0.49.0 ([#503](https://github.com/hairyhenderson/github-responder/issues/503)) ([d01b116](https://github.com/hairyhenderson/github-responder/commit/d01b116587f00077c86508a06f667941155aef11))
+
 ## [0.1.5](https://github.com/hairyhenderson/github-responder/compare/v0.1.4...v0.1.5) (2026-11-24)
 
 
